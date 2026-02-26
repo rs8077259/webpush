@@ -1,0 +1,21 @@
+{
+  "name": "js_backend",
+  "version": "1.0.0",
+  "description": "learning to impliment webpush and service worker using express",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "web-push",
+    "service-worker"
+  ],
+  "author": "Raj Singh",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "web-push": "^3.6.7"
+  }
+}
